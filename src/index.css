@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body {
+    min-height: 100vh;
+    background: linear-gradient(50deg, #ffecd2 0%, #fcb69f 100%);
+}
+.active{
+    background-color: black;
+    color: #4A148C;
+    border-radius: 17px;
+}
